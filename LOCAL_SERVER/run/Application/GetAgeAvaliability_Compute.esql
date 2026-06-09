@@ -1,0 +1,34 @@
+CREATE COMPUTE MODULE GetAgeAvaliability_Compute
+	CREATE FUNCTION Main() RETURNS BOOLEAN
+	BEGIN
+		SET OutputRoot.Properties = InputProperties;
+		
+		SET OutputRoot.HTTPReplyHeader."X-Original-HTTP-Status-Code" = 200;
+		SET OutputRoot.HTTPReplyHeader."Content-Type" = 'application/json; charset=utf-8';
+		
+		DECLARE age CHARACTER InputRoot.JSON.Data.age;
+		DECLARE valitedAge DECIMAL CAST(age AS DECIMAL DEFAULT NULL);
+		
+		DECLARE name CHARACTER InputRoot.JSON.Data.name;
+		
+		IF valitedAge IS NULL THEN
+			THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 1 VALUES('Idade inválida.');
+		ELSEIF valitedAge < 0 THEN
+			THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 2 VALUES('Idade não pode ser negativa.');
+		END IF;
+		
+		IF name IS NULL OR name = '' THEN
+			THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 1 VALUES('Nome vazio.');
+		END IF;
+		
+		IF valitedAge >= 18 THEN
+			SET OutputRoot.JSON.Data.mensagem = name || ' é maior de idade.';
+			SET OutputRoot.JSON.Data.maiorDeIdade = TRUE;
+		ELSE
+			SET OutputRoot.JSON.Data.mensagem = name || ' não é maior de idade.';
+			SET OutputRoot.JSON.Data.maiorDeIdade = FALSE;
+		END IF;
+		
+		RETURN TRUE;
+	END;
+END MODULE;

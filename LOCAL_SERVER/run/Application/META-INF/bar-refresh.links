@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy:Deploy xmlns:deploy="http://www.ibm.com/xmlns/prod/wmb/deploy/6.0.0" overrideConfigurableProperties="false" includeESQL="false">
+  <deployables>
+    <deployable deployed="true" barResourceTimeStamp="1781030625967" workspaceResource="/Application/BAR_APPLICATION.mxml">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\BAR_APPLICATION.mxml.&#xA;Successfully added file Application\BAR_APPLICATION.mxml to BAR file.&#xA;" severity="0"/>
+      <barEntry name="BAR_APPLICATION.mxml"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781031582746" workspaceResource="/Application/Compute_Request.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Compute_Request.esql.&#xA;Dependent ESQL file Message_Flow_Compute.esql is added to the BAR file.&#xA;&#xA;Successfully added file Application\Compute_Request.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="Compute_Request.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1780507216423" workspaceResource="/Application/Compute_Response.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Compute_Response.esql.&#xA;Successfully added file Application\Compute_Response.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="Compute_Response.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781029717434" workspaceResource="/Application/GetAgeAvaliability.msgflow">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability.msgflow.&#xA;Successfully added file Application\GetAgeAvaliability.msgflow to BAR file.&#xA;" severity="0"/>
+      <barEntry name="GetAgeAvaliability.msgflow"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781031476388" workspaceResource="/Application/GetAgeAvaliability_Compute.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability_Compute.esql.&#xA;Successfully added file Application\GetAgeAvaliability_Compute.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="GetAgeAvaliability_Compute.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781031245949" workspaceResource="/Application/GetAgeAvaliability_Exception.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability_Exception.esql.&#xA;Successfully added file Application\GetAgeAvaliability_Exception.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="GetAgeAvaliability_Exception.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781029492637" workspaceResource="/Application/GetNumberInFull.msgflow">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetNumberInFull.msgflow.&#xA;Successfully added file Application\GetNumberInFull.msgflow to BAR file.&#xA;" severity="0"/>
+      <barEntry name="GetNumberInFull.msgflow"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781031312066" workspaceResource="/Application/GetResult_Compute.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetResult_Compute.esql.&#xA;Successfully added file Application\GetResult_Compute.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="GetResult_Compute.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781030333510" workspaceResource="/Application/Message_Flow_ERROR_COMPUTE_FAILURE.esql">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Message_Flow_ERROR_COMPUTE_FAILURE.esql.&#xA;Successfully added file Application\Message_Flow_ERROR_COMPUTE_FAILURE.esql to BAR file.&#xA;" severity="0"/>
+      <barEntry name="Message_Flow_ERROR_COMPUTE_FAILURE.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1780422320565" workspaceResource="/Application/application.descriptor">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\application.descriptor.&#xA;Successfully added file Application\application.descriptor to BAR file.&#xA;Elapsed time: 0 second(s).&#xA;&#xA;Successfully added file Application\application.descriptor to BAR file.&#xA;" severity="0"/>
+      <barEntry name="application.descriptor"/>
+    </deployable>
+  </deployables>
+</deploy:Deploy>

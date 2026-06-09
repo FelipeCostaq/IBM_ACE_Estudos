@@ -1,0 +1,25 @@
+CREATE COMPUTE MODULE GetAgeAvaliability_Exception
+	CREATE FUNCTION Main() RETURNS BOOLEAN
+	BEGIN
+		SET OutputRoot.Properties = InputProperties;
+		
+		SET OutputRoot.HTTPReplyHeader."X-Original-HTTP-Status-Code" = 400;
+		SET OutputRoot.HTTPReplyHeader."Content-Type" = 'application/json; charset=utf-8';
+		
+		DECLARE ptrException REFERENCE TO InputExceptionList.*[1];
+		DECLARE errorMessage CHARACTER 'Erro interno no processamento.'; 
+		
+		WHILE LASTMOVE(ptrException) DO
+			IF ptrException.Number IS NOT NULL THEN
+				IF EXISTS(ptrException.Insert[]) THEN
+					SET errorMessage = ptrException.Insert[1].Text;
+				END IF;
+			END IF;
+			MOVE ptrException LASTCHILD;
+		END WHILE;
+		
+		SET OutputRoot.JSON.Data.erro.mensagem = errorMessage;
+		
+		RETURN TRUE;
+	END;
+END MODULE;

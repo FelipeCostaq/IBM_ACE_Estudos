@@ -1,0 +1,18 @@
+CREATE COMPUTE MODULE Log_Failure
+    CREATE FUNCTION Main() RETURNS BOOLEAN
+    BEGIN
+        DECLARE exMsg CHARACTER '';
+        DECLARE I INTEGER 1;
+        DECLARE J INTEGER CARDINALITY(InputExceptionList.*[]);
+        WHILE I <= J DO
+            SET exMsg = exMsg || CAST(I AS CHARACTER) || ': ' || 
+                        COALESCE(CAST(InputExceptionList.*[I].Text AS CHARACTER), 'null') || ' | ';
+            SET I = I + 1;
+        END WHILE;
+        
+        SET OutputRoot.HTTPResponseHeader."Content-Type" = 'application/json';
+        SET OutputLocalEnvironment.Destination.HTTP.ReplyStatusCode = 500;
+        SET OutputRoot.JSON.Data.erro = exMsg;
+        RETURN TRUE;
+    END;
+END MODULE;

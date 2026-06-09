@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Broker deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+  <CompiledApplication>
+    <ConfigurableProperty uri="startMode">
+    </ConfigurableProperty>
+  </CompiledApplication>
+  <CompiledMessageFlow name="GetAgeAvaliability" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability.connectDatasourceBeforeFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability.dataSource">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability_Exception.connectDatasourceBeforeFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability_Exception.dataSource">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability_Exception.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.URLSpecifier" override="/api/age/avaliability">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.decompressInputMessage">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.faultFormat">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.timeoutForClient">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.useHTTPS">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Input.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Reply.compressionType">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#HTTP Reply.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#additionalInstances">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#commitCount">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#commitInterval">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#consumerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#consumerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#coordinatedTransaction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#maximumRateMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#monitoringProfile">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#notificationThresholdMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#processingTimeoutAction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#processingTimeoutSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#providerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#providerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#startInstancesWhenFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#startMode">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetAgeAvaliability#wlmPolicy">
+    </ConfigurableProperty>
+  </CompiledMessageFlow>
+  <CompiledMessageFlow name="GetNumberInFull" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Error.connectDatasourceBeforeFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Error.dataSource">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Error.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Request.connectDatasourceBeforeFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Request.dataSource">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Request.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Response.connectDatasourceBeforeFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Response.dataSource">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#Compute_Response.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.URLSpecifier" override="/api/input">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.decompressInputMessage">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.faultFormat">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.timeoutForClient">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.useHTTPS">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Input.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Reply.compressionType">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Reply.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.URLSpecifier" override="https://www.dataaccess.com/webservicesserver/numberconversion.wso">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.acceptCompressedResponses">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.allowedCiphers">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.enableCRLCheck">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.enableKeepAlive">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.hostnameChecking">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.httpProxyLocation">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.httpVersion" override="1.1">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.keyAlias">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.policyUrl">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.protocol" override="TLS">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.requestCompressionType">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.timeoutForServer" override="10">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#HTTP Request.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#additionalInstances">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#commitCount">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#commitInterval">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#consumerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#consumerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#coordinatedTransaction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#maximumRateMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#monitoringProfile">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#notificationThresholdMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#processingTimeoutAction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#processingTimeoutSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#providerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#providerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#startInstancesWhenFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#startMode">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="GetNumberInFull#wlmPolicy">
+    </ConfigurableProperty>
+  </CompiledMessageFlow>
+</Broker>

@@ -1,0 +1,22 @@
+CREATE COMPUTE MODULE Compute_Request
+    CREATE FUNCTION Main() RETURNS BOOLEAN
+    BEGIN
+        DECLARE number CHARACTER InputRoot.JSON.Data.number;
+        DECLARE validatedNumber DECIMAL CAST(number AS DECIMAL DEFAULT NULL);
+		
+		IF validatedNumber IS NULL OR number = '' THEN
+		    THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 1 VALUES('Número inválido.');
+		ELSEIF validatedNumber < 0 THEN
+		    THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 2 VALUES('Número não pode ser negativo.');
+		END IF;
+
+        SET OutputRoot.HTTPRequestHeader."Content-Type" = 'text/xml; charset=utf-8';
+        SET OutputRoot.HTTPRequestHeader."SOAPAction" = '""';
+
+        SET OutputRoot.XMLNSC."soap:Envelope".(XMLNSC.NamespaceDecl)xmlns:soap = 'http://schemas.xmlsoap.org/soap/envelope/';
+        SET OutputRoot.XMLNSC."soap:Envelope"."soap:Body"."ns0:NumberToWords".(XMLNSC.NamespaceDecl)xmlns:ns0 = 'http://www.dataaccess.com/webservicesserver/';
+        SET OutputRoot.XMLNSC."soap:Envelope"."soap:Body"."ns0:NumberToWords"."ns0:ubiNum" = number;
+
+        RETURN TRUE;
+    END;
+END MODULE;

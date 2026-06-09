@@ -1,0 +1,11 @@
+---
+ResourceManagers: 
+  HTTPConnector: 
+    ListenerPort: '7800'
+  JVM: 
+    jvmDebugPort: '9998'
+RestAdminListener: 
+  port: '7601'
+Monitoring: 
+  MessageFlow: 
+    publicationOn: 'active'

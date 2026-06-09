@@ -1,0 +1,18 @@
+CREATE COMPUTE MODULE Compute_Response
+    CREATE FUNCTION Main() RETURNS BOOLEAN
+    BEGIN
+        DECLARE resultado CHARACTER;
+        DECLARE refEnvelope REFERENCE TO InputRoot.XMLNSC.*[2];
+        DECLARE refBody REFERENCE TO refEnvelope.*[2];
+        DECLARE refResponse REFERENCE TO refBody.*[1];
+        DECLARE refResult REFERENCE TO refResponse.*[2];
+        SET resultado = CAST(refResult AS CHARACTER);
+
+        SET OutputRoot.HTTPResponseHeader."Content-Type" = 'application/json';
+        SET OutputLocalEnvironment.Destination.HTTP.ReplyStatusCode = 200;
+        SET OutputRoot.JSON.Data.status = 'ok';
+        SET OutputRoot.JSON.Data.resultado = resultado;
+
+        RETURN TRUE;
+    END;
+END MODULE;
