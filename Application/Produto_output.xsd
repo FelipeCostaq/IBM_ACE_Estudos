@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="Produto" type="ProdutoType"/>
+
+  <xs:complexType name="ProdutoType">
+    <xs:sequence>
+      <xs:element name="Nome"     type="xs:string"/>
+      <xs:element name="Preco"    type="xs:double"/>
+      <xs:element name="Estoque"  type="xs:integer"/>
+      <xs:element name="Fornecedor" type="FornecedorType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="FornecedorType">
+    <xs:sequence>
+      <xs:element name="Nome" type="xs:string"/>
+      <xs:element name="Pais" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>

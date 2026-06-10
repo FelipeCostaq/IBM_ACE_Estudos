@@ -6,18 +6,18 @@
       <barEntry name="BAR_APPLICATION.mxml"/>
     </deployable>
     <deployable deployed="true" barResourceTimeStamp="1781031582746" workspaceResource="/Application/Compute_Request.esql">
-      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Compute_Request.esql.&#xA;Dependent ESQL file Message_Flow_Compute.esql is added to the BAR file.&#xA;&#xA;Successfully added file Application\Compute_Request.esql to BAR file.&#xA;" severity="0"/>
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Compute_Request.esql.&#xA;Successfully added file Application\Compute_Request.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="Compute_Request.esql"/>
     </deployable>
     <deployable deployed="true" barResourceTimeStamp="1780507216423" workspaceResource="/Application/Compute_Response.esql">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Compute_Response.esql.&#xA;Successfully added file Application\Compute_Response.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="Compute_Response.esql"/>
     </deployable>
-    <deployable deployed="true" barResourceTimeStamp="1781029717434" workspaceResource="/Application/GetAgeAvaliability.msgflow">
+    <deployable deployed="true" barResourceTimeStamp="1781034965982" workspaceResource="/Application/GetAgeAvaliability.msgflow">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability.msgflow.&#xA;Successfully added file Application\GetAgeAvaliability.msgflow to BAR file.&#xA;" severity="0"/>
       <barEntry name="GetAgeAvaliability.msgflow"/>
     </deployable>
-    <deployable deployed="true" barResourceTimeStamp="1781031476388" workspaceResource="/Application/GetAgeAvaliability_Compute.esql">
+    <deployable deployed="true" barResourceTimeStamp="1781033595798" workspaceResource="/Application/GetAgeAvaliability_Compute.esql">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability_Compute.esql.&#xA;Successfully added file Application\GetAgeAvaliability_Compute.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="GetAgeAvaliability_Compute.esql"/>
     </deployable>
@@ -25,7 +25,7 @@
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetAgeAvaliability_Exception.esql.&#xA;Successfully added file Application\GetAgeAvaliability_Exception.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="GetAgeAvaliability_Exception.esql"/>
     </deployable>
-    <deployable deployed="true" barResourceTimeStamp="1781029492637" workspaceResource="/Application/GetNumberInFull.msgflow">
+    <deployable deployed="true" barResourceTimeStamp="1781032300052" workspaceResource="/Application/GetNumberInFull.msgflow">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetNumberInFull.msgflow.&#xA;Successfully added file Application\GetNumberInFull.msgflow to BAR file.&#xA;" severity="0"/>
       <barEntry name="GetNumberInFull.msgflow"/>
     </deployable>
@@ -33,9 +33,33 @@
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\GetResult_Compute.esql.&#xA;Successfully added file Application\GetResult_Compute.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="GetResult_Compute.esql"/>
     </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781119351948" workspaceResource="/Application/JsonToXml.msgflow">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\JsonToXml.msgflow.&#xA;Successfully added file Application\JsonToXml.msgflow to BAR file.&#xA;" severity="0"/>
+      <barEntry name="JsonToXml.msgflow"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781116998971" workspaceResource="/Application/JsonToXml_Mapping.map">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\JsonToXml_Mapping.map.&#xA;Successfully added file Application\JsonToXml_Mapping.map to BAR file.&#xA;" severity="0"/>
+      <barEntry name="JsonToXml_Mapping.map"/>
+    </deployable>
     <deployable deployed="true" barResourceTimeStamp="1781030333510" workspaceResource="/Application/Message_Flow_ERROR_COMPUTE_FAILURE.esql">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Message_Flow_ERROR_COMPUTE_FAILURE.esql.&#xA;Successfully added file Application\Message_Flow_ERROR_COMPUTE_FAILURE.esql to BAR file.&#xA;" severity="0"/>
       <barEntry name="Message_Flow_ERROR_COMPUTE_FAILURE.esql"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781115875683" workspaceResource="/Application/Produto_input.json">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Produto_input.json.&#xA;Successfully added file Application\Produto_input.json to BAR file.&#xA;Elapsed time: 0 second(s).&#xA;&#xA;Successfully added file Application\Produto_input.json to BAR file.&#xA;" severity="0"/>
+      <barEntry name="Produto_input.json"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781115829319" workspaceResource="/Application/Produto_output.xsd">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\Produto_output.xsd.&#xA;Successfully added file Application\Produto_output.xsd to BAR file.&#xA;" severity="0"/>
+      <barEntry name="Produto_output.xsd"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781119376997" workspaceResource="/Application/XmlToJson.msgflow">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\XmlToJson.msgflow.&#xA;Successfully added file Application\XmlToJson.msgflow to BAR file.&#xA;" severity="0"/>
+      <barEntry name="XmlToJson.msgflow"/>
+    </deployable>
+    <deployable deployed="true" barResourceTimeStamp="1781117712249" workspaceResource="/Application/XmlToJson_Mapping.map">
+      <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\XmlToJson_Mapping.map.&#xA;Successfully added file Application\XmlToJson_Mapping.map to BAR file.&#xA;" severity="0"/>
+      <barEntry name="XmlToJson_Mapping.map"/>
     </deployable>
     <deployable deployed="true" barResourceTimeStamp="1780422320565" workspaceResource="/Application/application.descriptor">
       <deployableStatus code="0" key="DEPLOYABLE_LAST_COMPILE_STATUS" message="&#xA;Processing file Application\application.descriptor.&#xA;Successfully added file Application\application.descriptor to BAR file.&#xA;Elapsed time: 0 second(s).&#xA;&#xA;Successfully added file Application\application.descriptor to BAR file.&#xA;" severity="0"/>

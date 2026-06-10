@@ -2,15 +2,15 @@ CREATE COMPUTE MODULE GetAgeAvaliability_Compute
 	CREATE FUNCTION Main() RETURNS BOOLEAN
 	BEGIN
 		SET OutputRoot.Properties = InputProperties;
-		
+
 		SET OutputRoot.HTTPReplyHeader."X-Original-HTTP-Status-Code" = 200;
 		SET OutputRoot.HTTPReplyHeader."Content-Type" = 'application/json; charset=utf-8';
-		
+
 		DECLARE age CHARACTER InputRoot.JSON.Data.age;
 		DECLARE valitedAge DECIMAL CAST(age AS DECIMAL DEFAULT NULL);
-		
+
 		DECLARE name CHARACTER InputRoot.JSON.Data.name;
-		
+	
 		IF valitedAge IS NULL THEN
 			THROW USER EXCEPTION CATALOG 'ErrorCatalog' MESSAGE 1 VALUES('Idade inválida.');
 		ELSEIF valitedAge < 0 THEN

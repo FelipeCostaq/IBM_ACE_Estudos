@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<Broker deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+<Broker deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-10 19:23:07">
   <CompiledApplication>
     <ConfigurableProperty uri="startMode">
     </ConfigurableProperty>
   </CompiledApplication>
-  <CompiledMessageFlow name="GetAgeAvaliability" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+  <CompiledMessageFlow name="GetAgeAvaliability" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-10 19:23:07">
     <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability.connectDatasourceBeforeFlowStarts">
     </ConfigurableProperty>
     <ConfigurableProperty uri="GetAgeAvaliability#GetAgeAvaliability.dataSource">
@@ -70,7 +70,7 @@
     <ConfigurableProperty uri="GetAgeAvaliability#wlmPolicy">
     </ConfigurableProperty>
   </CompiledMessageFlow>
-  <CompiledMessageFlow name="GetNumberInFull" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-09 18:59:56">
+  <CompiledMessageFlow name="GetNumberInFull" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-10 19:23:07">
     <ConfigurableProperty uri="GetNumberInFull#Compute_Error.connectDatasourceBeforeFlowStarts">
     </ConfigurableProperty>
     <ConfigurableProperty uri="GetNumberInFull#Compute_Error.dataSource">
@@ -170,6 +170,114 @@
     <ConfigurableProperty uri="GetNumberInFull#startMode">
     </ConfigurableProperty>
     <ConfigurableProperty uri="GetNumberInFull#wlmPolicy">
+    </ConfigurableProperty>
+  </CompiledMessageFlow>
+  <CompiledMessageFlow name="XmlToJson" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-10 19:23:07">
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.URLSpecifier" override="/api/xml-to-json">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.decompressInputMessage">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.faultFormat">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.timeoutForClient">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.useHTTPS">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Input.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Reply.compressionType">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#HTTP Reply.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#additionalInstances">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#commitCount">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#commitInterval">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#consumerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#consumerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#coordinatedTransaction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#maximumRateMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#monitoringProfile">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#notificationThresholdMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#processingTimeoutAction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#processingTimeoutSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#providerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#providerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#startInstancesWhenFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#startMode">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="XmlToJson#wlmPolicy">
+    </ConfigurableProperty>
+  </CompiledMessageFlow>
+  <CompiledMessageFlow name="JsonToXml" deployBarfile="C:\Users\Lucas\IBM\ACET12\workspace\GeneratedBarFiles\Applicationproject.generated.bar" deployTimestamp="2026-06-10 19:23:07">
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.URLSpecifier" override="/api/json-to-xml">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.decompressInputMessage">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.faultFormat">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.timeoutForClient">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.useHTTPS">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Input.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Reply.compressionType">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#HTTP Reply.validateMaster">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#additionalInstances">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#commitCount">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#commitInterval">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#consumerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#consumerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#coordinatedTransaction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#maximumRateMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#monitoringProfile">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#notificationThresholdMsgsPerSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#processingTimeoutAction">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#processingTimeoutSec">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#providerPolicySet">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#providerPolicySetBindings">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#securityProfileName">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#startInstancesWhenFlowStarts">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#startMode">
+    </ConfigurableProperty>
+    <ConfigurableProperty uri="JsonToXml#wlmPolicy">
     </ConfigurableProperty>
   </CompiledMessageFlow>
 </Broker>
